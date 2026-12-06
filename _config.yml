@@ -1,0 +1,6 @@
+title: Daniel Quach
+description: Daniel Quach rendering blog
+theme: minimal
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
