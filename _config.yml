@@ -1,6 +1,6 @@
 title: Daniel Quach
-description: Daniel Quach rendering blog
-theme: jekyll-theme-minimal
+description: Thoughts on pixels
+theme: minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
